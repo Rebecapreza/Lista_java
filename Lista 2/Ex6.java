@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import java.util.Random;
 import java.util.Scanner;
 
@@ -43,5 +44,10 @@ public class Ex6 {
         System.out.println("Número aleatório gerado: " + numeroAleatorio);
 
         scanner.close();
+=======
+public class Ex6 {
+    public static void main (String[] args){
+
+>>>>>>> f3fc1149d97dc7b41b7ada7cd4e1ed50c0ba523c
     }
 }

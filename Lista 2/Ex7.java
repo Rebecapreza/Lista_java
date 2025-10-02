@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import java.util.Scanner;
 
 public class Ex7 {
@@ -81,3 +82,7 @@ public class Ex7 {
         scanner.close();
     }
 }
+=======
+public class Ex7 {
+}
+>>>>>>> f3fc1149d97dc7b41b7ada7cd4e1ed50c0ba523c
